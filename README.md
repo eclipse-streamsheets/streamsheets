@@ -1,5 +1,9 @@
 <h1 align="center">Welcome to the Streamsheet® core project</h1>
 
+## THIS PROJECT IS ARCHIVED
+
+This project’s repositories are archived and read-only. They remain available for reference, but are no longer actively maintained. If you are interested in resuming development, please contact the Eclipse Management Organization (EMO) at emo@eclipse-foundation.org.
+
 <div align="center">
 	<!-- <a href="https://travis-ci.com/cedalo/streamsheets"
 		><img
